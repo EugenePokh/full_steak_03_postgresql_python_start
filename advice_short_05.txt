@@ -1,0 +1,23 @@
+Занятие 5
+3. PostgreSQL
+3.1. Установка
+https://www.postgresql.org/
+
+3.2. Общие настройки подключения
+host='localhost',
+database='postgres',
+user='postgres',
+password='postgres',
+port=5432
+
+4. Python
+https://www.python.org/
+
+4.1. Загрузка данных в базу PostgreSQL
+4.1.1. Вирутальное окружение (опционально)
+python -m venv myenv //установить виртуальное окружение
+source myenv/bin/activate //включить вирутальное окружение
+deactivate //выключить вирутальнео окружение
+
+4.1.2. Усатновка зависимостей
+pip install pandas openpyxl psycopg2-binary sqlalchemy
